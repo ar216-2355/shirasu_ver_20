@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "S4B-ZR-3_4_LF__SN_"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2025-04-07-03:08:47)
+    (mountForm default
+        (footprintRef "S4BZR34LFSN")
+        (spec "System")
+    )
+)

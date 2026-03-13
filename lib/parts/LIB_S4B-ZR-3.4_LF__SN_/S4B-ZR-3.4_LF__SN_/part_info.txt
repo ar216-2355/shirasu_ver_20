@@ -1,0 +1,9 @@
+Manufacturer=JST (JAPAN SOLDERLESS TERMINALS)
+PartNumber=S4B-ZR-3.4(LF)(SN)
+PartCategory=Connector
+PackageCategory=Other
+PinCount=4
+Version=2.2
+Released=2022-10-05 05:39:18
+Downloaded=2026-03-10 02:34:50
+3D=Y

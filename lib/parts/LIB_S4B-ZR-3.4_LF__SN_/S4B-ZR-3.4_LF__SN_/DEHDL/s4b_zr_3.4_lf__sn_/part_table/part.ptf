@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'S4B_ZR_3.4_LF__SN_'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "JST (JAPAN SOLDERLESS TERMINALS)", "S4B-ZR-3.4(LF)(SN)" (!) = "", "S4BZR34LFSN", "Other", "306-S4BZR3.4LFSN", "https://www.mouser.co.uk/ProductDetail/JST-Commercial/S4B-ZR-3.4LFSN?qs=QpmGXVUTftEApyTAP%252BBMxQ%3D%3D", "Connector Header Through Hole, Right Angle 4 position 0.059" (1.50mm) 1A 50V", "http://www.jst-mfg.com/product/pdf/eng/eZH.pdf", "3.7 mm"
+END_PART
+
+END.
